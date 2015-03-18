@@ -20,36 +20,6 @@ The Parallel Computing toolbox and a CUDA-compatible GPU are required to run GPU
 
 To test whether the Parallel Computing toolbox is installed and your GPU device is compatible, execute `gpuDevice(1)` in MATLAB.  If successful, the response should be a CUDADevice object as shown in the following example:
 
-```
->> gpuDevice(1)
-
-ans = 
-
-  CUDADevice with properties:
-
-                      Name: 'GeForce GTX 780M'
-                     Index: 1
-         ComputeCapability: '3.0'
-            SupportsDouble: 1
-             DriverVersion: 6.5000
-            ToolkitVersion: 6
-        MaxThreadsPerBlock: 1024
-          MaxShmemPerBlock: 49152
-        MaxThreadBlockSize: [1024 1024 64]
-               MaxGridSize: [2.1475e+09 65535 65535]
-                 SIMDWidth: 32
-               TotalMemory: 4.2945e+09
-           AvailableMemory: 455245824
-       MultiprocessorCount: 8
-              ClockRateKHz: 784000
-               ComputeMode: 'Default'
-      GPUOverlapsTransfers: 1
-    KernelExecutionTimeout: 1
-          CanMapHostMemory: 1
-           DeviceSupported: 1
-            DeviceSelected: 1
-```
-
 ## Global Variables
 
 
