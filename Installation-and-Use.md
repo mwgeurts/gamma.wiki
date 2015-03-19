@@ -26,7 +26,7 @@ To compute Gamma, execute `CalcGamma()` with one of the following syntaxes:
 
 ```matlab
 gamma = CalcGamma(reference, target, percent, dta);
-gamma = CalcGamma(reference, target, percent, dta, 'Option', Value, ...);
+gamma = CalcGamma(..., 'OptionName', OptionValue);
 
 ```
 
