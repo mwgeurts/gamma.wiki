@@ -52,3 +52,14 @@ Computation times are documented based on the following system configuration and
 | 17 | Data Validation Checks Functional | Pass |
 | 18 | Code Analyzer Messages | 0 |
 | 19 | Cumulative Cyclomatic Complexity | 62 |
+
+## Code Coverage
+
+| Specification | CalcGamma | GammaEquation |
+|---------------|-----------|---------------|
+| Total lines in function| | 40 |
+| Non-code lines (comments, blank lines) |  | 35 |
+| Code lines (lines that can run) |  | 5 |
+| Code lines that did run |  | 5 |
+| Code lines that did not run | | 5 | 
+| Coverage (did run/can run) |  | 100.00 % |
