@@ -26,6 +26,7 @@ To compute Gamma, execute `CalcGamma()` with one of the following syntaxes:
 
 ```matlab
 gamma = CalcGamma(reference, target, percent, dta);
+gamma = CalcGamma(reference, target, percent, dta, 'OptionName', OptionValue, ...);
 
 ```
 
@@ -76,5 +77,4 @@ The following variables are returned upon succesful completion:
 | Variable | Type | Description |
 |----------|------|-------------|
 | gamma | double array | Array of the same dimensions as `target.data` containing the computed Gamma index values |
-
 
