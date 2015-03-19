@@ -26,9 +26,7 @@ To compute Gamma, execute `CalcGamma()` with one of the following syntaxes:
 
 ```matlab
 gamma = CalcGamma(reference, target, percent, dta);
-gamma = CalcGamma(reference, target, percent, dta, local);
-gamma = CalcGamma(reference, target, percent, dta, local, abs);
-gamma = CalcGamma(reference, target, percent, dta, local, abs, restrict);
+
 ```
 
 ## Example
@@ -46,7 +44,7 @@ percent = 3;
 dta = 0.5; % mm
 local = 0; % Perform global gamma
    
-gamma = CalcGamma(reference, target, percent, dta, local);
+gamma = CalcGamma(reference, target, percent, dta, 'local', local);
 ```
 
 ## Input Arguments
@@ -59,10 +57,16 @@ The following variables are required for proper execution:
 | target | structure | Target data containing the fields `start`, `width`, and `data`. The field `start` is an array containing the coordinates along each dimension of the first voxel, `width` is an array containing the width of each voxel along each dimension, and `data` is an n-dimensional array |
 | percent | double | Gamma absolute criterion percentage |
 | dta | double | Gamma Distance To Agreement (DTA) criterion, in the same units as the reference and target width structure fields |
-| local (optional)| logical | Indicates whether to perform a local (1) or global (0) Gamma computation.  If not present, the function will assume a global Gamma computation. |
-| abs (optional) | double | Reference value for the global absolute criterion.  Is used with the percentage from varargin{3} to compute absolute value.  If not present, the maximum value in the reference data is used. |
-| restrict (optional) | logical | restricted search flag. If 1, only the gamma values along the X/Y/Z axes are computed during 3D comptation. If 0 or not provided, the entire rectangular search space is computed. |
 
+The following options can be passed to this argument as name/value pairs:
+
+| Variable | Type | Description |
+|----------|------|-------------|
+| local | logical | Indicates whether to perform a local (1) or global (0) Gamma computation.  If not present, the function will assume a global Gamma computation. |
+| refval | double | Reference value for the global absolute criterion.  Is used with the percentage from varargin{3} to compute absolute value.  If not present, the maximum value in the reference data is used. |
+| restrict | logical | restricted search flag. If 1, only the gamma values along the X/Y/Z axes are computed during 3D comptation. If 0 or not provided, the entire rectangular search space is computed. |
+| res | integer | DTA resolution factor.  The number of distance steps equal the resolution factor multiplied by the limit.  If not provided, the factor is 100 for 1D, 50 for 2D, and 20 for 3D calculations.
+| limit | double | The DTA limit.  This number determines how far the function will search in the distance axes when computing Gamma.  This also therefore specifies the maximum "real" Gamma Index value. |
 ## Output Arguments
 
 The following variables are returned upon succesful completion:
@@ -70,6 +74,5 @@ The following variables are returned upon succesful completion:
 | Variable | Type | Description |
 |----------|------|-------------|
 | gamma | double array | Array of the same dimensions as `target.data` containing the computed Gamma index values |
-
 
 
