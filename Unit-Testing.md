@@ -51,7 +51,7 @@ Computation times are documented based on the following system configuration and
 | 16 | Dose Volume 3D Gamma CPU Computation Time | 251.7 sec |
 | 17 | Data Validation Checks Functional | Pass |
 | 18 | Code Analyzer Messages | 0 |
-| 19 | Cumulative Cyclomatic Complexity | 62 |
+| 19 | Cumulative Cyclomatic Complexity | 61 |
 
 ## Code Coverage
 
