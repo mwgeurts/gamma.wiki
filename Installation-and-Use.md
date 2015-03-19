@@ -66,7 +66,9 @@ The following options can be passed to this argument as name/value pairs:
 | refval | double | Reference value for the global absolute criterion.  Is used with the percentage from varargin{3} to compute absolute value.  If not present, the maximum value in the reference data is used. |
 | restrict | logical | restricted search flag. If 1, only the gamma values along the X/Y/Z axes are computed during 3D comptation. If 0 or not provided, the entire rectangular search space is computed. |
 | res | integer | DTA resolution factor.  The number of distance steps equal the resolution factor multiplied by the limit.  If not provided, the factor is 100 for 1D, 50 for 2D, and 20 for 3D calculations.
-| limit | double | The DTA limit.  This number determines how far the function will search in the distance axes when computing Gamma.  This also therefore specifies the maximum "real" Gamma Index value. |
+| limit | double | The DTA limit.  This number determines how far the function will search in the distance axes when computing Gamma.  This also therefore specifies the maximum "real" Gamma Index value. If not provided, the function will use 2. |
+
+
 ## Output Arguments
 
 The following variables are returned upon succesful completion:
