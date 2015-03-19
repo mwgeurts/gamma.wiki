@@ -26,5 +26,29 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
-| Input Data | ../test_data/InputData.mat |
-| Reference Data | ../test_data/OutputData.mat |
+| Large 1D Gamma Array | 1 x 2001  |
+| Beam Profile 1D Gamma Array | 1 x 498  |
+| Simple 2D Gamma Array | 100 x 100  |
+| Dose Volume 3D Gamma Array | 284 x 256 x 158 |
+
+| ID | Test Case | Result |
+|----|----|----|
+| 1 | Large 1D Gamma GPU Result within 1e-5 | Pass |
+| 2 | Large 1D Gamma GPU Computation Time | 0.5 sec |
+| 3 | Large 1D Gamma CPU Result within 1e-5 | Pass |
+| 4 | Large 1D Gamma GPU Computation Time | 0.2 sec |
+| 5 | Beam Profile 1D Gamma GPU Result within 1e-5 | Pass |
+| 6 | Beam Profile 1D Gamma GPU Computation Time | 0.5 sec |
+| 7 | Beam Profile 1D Gamma CPU Result within 1e-5 | Pass |
+| 8 | Beam Profile 1D Gamma CPU Computation Time | 0.2 sec |
+| 9 | Simple 2D Gamma GPU Result within 1e-5 | Pass |
+| 10 | Simple 2D Gamma GPU Computation Time | 4.4 sec |
+| 11 | Simple 2D Gamma CPU Result within 1e-5 | Pass |
+| 12 | Simple 2D Gamma CPU Computation Time | 9.0 sec |
+| 13 | Dose Volume 3D Gamma GPU Result within 1e-5 | Pass |
+| 14 | Dose Volume 3D Gamma GPU Computation Time | 59.6 sec |
+| 15 | Dose Volume 3D Gamma CPU Result within 1e-5 | Pass |
+| 16 | Dose Volume 3D Gamma CPU Computation Time | 251.7 sec |
+| 17 | Data Validation Checks Functional | Pass |
+| 18 | Code Analyzer Messages | 0 |
+| 19 | Cumulative Cyclomatic Complexity | 62 |
