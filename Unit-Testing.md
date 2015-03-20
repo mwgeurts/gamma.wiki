@@ -4,6 +4,7 @@ Unit testing was performed using an automated test harness developed to execute 
 
 * [System Configuration](#system-configuration)
 * [Test Suite Results](#test-suite-results)
+* [Code Coverage](#code-coverage)
 
 ## Test System Configuration
 
@@ -55,11 +56,7 @@ Computation times are documented based on the following system configuration and
 
 ## Code Coverage
 
-| Specification | CalcGamma | GammaEquation |
-|---------------|-----------|---------------|
-| Total lines in function| 645 | 40 |
-| Non-code lines (comments, blank lines) | 445 | 35 |
-| Code lines (lines that can run) | 200 | 5 |
-| Code lines that did run | 178 | 5 |
-| Code lines that did not run | 22 | 5 | 
-| Coverage (did run/can run) | 89.00% | 100.00 % |
+| Function | Coverage |
+|------|----------|
+| CalcGamma | 89.0% |
+| GammaEquation | 100.0% |
