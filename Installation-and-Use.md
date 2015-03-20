@@ -4,7 +4,6 @@ The following sections provide instructions on installing, configuring, and exec
 
 * [Installation](#installation)
 * [Compatibility](#compatibility)
-* [Global Variables](#global-variables)
 * [Syntax](#syntax)
 * [Example](#example)
 * [Input Arguments](#input-arguments)
