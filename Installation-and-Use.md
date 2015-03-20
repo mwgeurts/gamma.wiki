@@ -4,6 +4,7 @@ The following sections provide instructions on installing, configuring, and exec
 
 * [Installation](#installation)
 * [Compatibility](#compatibility)
+* [Requirements](#requirements)
 * [Syntax](#syntax)
 * [Example](#example)
 * [Input Arguments](#input-arguments)
@@ -14,6 +15,10 @@ The following sections provide instructions on installing, configuring, and exec
 To install `CalcGamma()`, copy the CalcGamma.m MATLAB file from this repository into your MATLAB path. If installing as a submodule into another git repository, execute `git submodule add https://github.com/mwgeurts/gamma`.
 
 ## Compatibility
+
+See [[Unit Testing]] for system configuration details on which these functions were validated.
+
+## Requirements 
 
 The Parallel Computing toolbox and a CUDA-compatible GPU are required to run GPU based interpolation. CPU interpolation is automatically supported if not present.  Parallel execution of 1-D interpolation using GPU was introduced in MATLAB R2013a, 2-D interpolation in R2013b, and 3-D interpolation in R2014a.
 
@@ -76,4 +81,3 @@ The following variables are returned upon succesful completion:
 | Variable | Type | Description |
 |----------|------|-------------|
 | gamma | double array | Array of the same dimensions as `target.data` containing the computed Gamma index values |
-
