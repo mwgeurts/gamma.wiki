@@ -27,17 +27,17 @@ Computation times are documented based on the following system configuration and
 
 | Input Data | Value |
 |------------|-------|
-| Large 1D Gamma Array | 1 x 2001  |
+| Analytic 1D Gamma Array | 1 x 2001  |
 | Beam Profile 1D Gamma Array | 1 x 498  |
 | Simple 2D Gamma Array | 100 x 100  |
 | Dose Volume 3D Gamma Array | 284 x 256 x 158 |
 
 | ID | Test Case | Result |
 |----|----|----|
-| 1 | Large 1D Gamma GPU Result within 1e-5 | Pass |
-| 2 | Large 1D Gamma GPU Computation Time | 0.5 sec |
-| 3 | Large 1D Gamma CPU Result within 1e-5 | Pass |
-| 4 | Large 1D Gamma CPU Computation Time | 0.2 sec |
+| 1 | Analytic 1D Gamma GPU Result within 1e-5 | Pass |
+| 2 | Analytic 1D Gamma GPU Computation Time | 0.5 sec |
+| 3 | Analytic 1D Gamma CPU Result within 1e-5 | Pass |
+| 4 | Analytic 1D Gamma CPU Computation Time | 0.2 sec |
 | 5 | Beam Profile 1D Gamma GPU Result within 1e-5 | Pass |
 | 6 | Beam Profile 1D Gamma GPU Computation Time | 0.5 sec |
 | 7 | Beam Profile 1D Gamma CPU Result within 1e-5 | Pass |
