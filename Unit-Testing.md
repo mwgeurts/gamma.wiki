@@ -37,7 +37,7 @@ Computation times are documented based on the following system configuration and
 | 1 | Large 1D Gamma GPU Result within 1e-5 | Pass |
 | 2 | Large 1D Gamma GPU Computation Time | 0.5 sec |
 | 3 | Large 1D Gamma CPU Result within 1e-5 | Pass |
-| 4 | Large 1D Gamma GPU Computation Time | 0.2 sec |
+| 4 | Large 1D Gamma CPU Computation Time | 0.2 sec |
 | 5 | Beam Profile 1D Gamma GPU Result within 1e-5 | Pass |
 | 6 | Beam Profile 1D Gamma GPU Computation Time | 0.5 sec |
 | 7 | Beam Profile 1D Gamma CPU Result within 1e-5 | Pass |
