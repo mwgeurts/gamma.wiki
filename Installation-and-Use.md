@@ -16,7 +16,7 @@ To install `CalcGamma()`, copy the CalcGamma.m MATLAB file from this repository 
 
 ## Compatibility
 
-See [[Unit Testing]] for system configuration details on which these functions were validated.
+See [[Unit Testing]] for system configuration details on which this function was validated.
 
 ## Requirements 
 
