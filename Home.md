@@ -10,5 +10,5 @@ The following wiki pages contain additional information about this application. 
 
 * [[Computational Methods]]: here you will find details on the algorithms and methods used by this function 
 * [[Installation and Use]]: details instructions on how to install and use this function, and compatibility information
-* [[Troubleshooting]]: describes how to use the `Event()` function to troubleshoot and provides solutions to common problems
+* [[Troubleshooting]]: describes how to use the `Event()` function to troubleshoot and provides solutions to common problems encountered using this function
 * [[Unit Testing]]: lists the unit test results for the latest release
