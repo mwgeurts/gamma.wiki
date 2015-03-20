@@ -8,7 +8,7 @@ MATLAB is a registered trademark of MathWorks Inc.
 
 The following wiki pages contain additional information about this application.  Additional documentation can be found within the source code.
 
-* [[Computational Methods]]: here you will find details on the algorithms and methods used by this application 
+* [[Computational Methods]]: here you will find details on the algorithms and methods used by this function 
 * [[Installation and Use]]: details instructions on how to install and use this function, and compatibility information
 * [[Troubleshooting]]: describes how to use the `Event()` function to troubleshoot and provides solutions to common problems
 * [[Unit Testing]]: lists the unit test results for the latest release
