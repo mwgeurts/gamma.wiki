@@ -54,8 +54,6 @@ gamma = CalcGamma(reference, target, percent, dta, 'local', local);
 
 ## Input Arguments
 
-The following variables are required for proper execution: 
-
 | Variable | Type | Description |
 |----------|------|-------------|
 | reference | structure | Reference data containing the fields `start`, `width`, and `data`. The field `start` is an array containing the coordinates along each dimension of the first voxel, `width` is an array containing the width of each voxel along each dimension, and `data` is an n-dimensional array |
@@ -73,10 +71,7 @@ The following options can be passed to this argument as name/value pairs:
 | res | integer | DTA resolution factor.  The number of distance steps equal the resolution factor multiplied by the limit.  If not provided, the factor is 100 for 1D, 50 for 2D, and 20 for 3D calculations.
 | limit | double | DTA limit.  This number determines how far the function will search in the distance axes when computing Gamma.  This also therefore specifies the maximum "real" Gamma Index value. If not provided, the function will use 2. |
 
-
 ## Output Arguments
-
-The following variables are returned upon succesful completion:
 
 | Variable | Type | Description |
 |----------|------|-------------|
