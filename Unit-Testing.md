@@ -35,7 +35,7 @@ Computation times are documented based on the following system configuration and
 | ID | Test Case | Result |
 |----|----|----|
 | 1 | Analytic 1D Gamma GPU Result within 1e-5 | Pass |
-| 2 | Analytic 1D Gamma GPU Computation Time | 0.5 sec |
+| 2 | Analytic 1D Gamma GPU Computation Time | 0.7 sec |
 | 3 | Analytic 1D Gamma CPU Result within 1e-5 | Pass |
 | 4 | Analytic 1D Gamma CPU Computation Time | 0.2 sec |
 | 5 | Beam Profile 1D Gamma GPU Result within 1e-5 | Pass |
@@ -43,13 +43,13 @@ Computation times are documented based on the following system configuration and
 | 7 | Beam Profile 1D Gamma CPU Result within 1e-5 | Pass |
 | 8 | Beam Profile 1D Gamma CPU Computation Time | 0.2 sec |
 | 9 | Simple 2D Gamma GPU Result within 1e-5 | Pass |
-| 10 | Simple 2D Gamma GPU Computation Time | 4.4 sec |
+| 10 | Simple 2D Gamma GPU Computation Time | 4.6 sec |
 | 11 | Simple 2D Gamma CPU Result within 1e-5 | Pass |
-| 12 | Simple 2D Gamma CPU Computation Time | 9.0 sec |
+| 12 | Simple 2D Gamma CPU Computation Time | 8.9 sec |
 | 13 | Dose Volume 3D Gamma GPU Result within 1e-5 | Pass |
-| 14 | Dose Volume 3D Gamma GPU Computation Time | 59.6 sec |
+| 14 | Dose Volume 3D Gamma GPU Computation Time | 57.2 sec |
 | 15 | Dose Volume 3D Gamma CPU Result within 1e-5 | Pass |
-| 16 | Dose Volume 3D Gamma CPU Computation Time | 251.7 sec |
+| 16 | Dose Volume 3D Gamma CPU Computation Time | 249.8 sec |
 | 17 | Data Validation Checks Functional | Pass |
 | 18 | Code Analyzer Messages | 0 |
 | 19 | Cumulative Cyclomatic Complexity | 61 |
@@ -58,5 +58,5 @@ Computation times are documented based on the following system configuration and
 
 | Function | Coverage |
 |------|----------|
-| CalcGamma | 89.0% |
+| CalcGamma | 94.0% |
 | GammaEquation | 100.0% |
